@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="hi-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar Calculator | Tejas Solar - Solar Installation in MP</title>
+  <meta name="description" content="Estimate solar system size, project cost, subsidy, monthly savings and payback for homes and businesses in Madhya Pradesh.">
+  <meta name="keywords" content="solar calculator MP, solar savings calculator India, rooftop solar cost ashoknagar, solar payback guna, solar subsidy calculator">
+  <link rel="canonical" href="https://tejassolar.in/calculator.html">
+  <meta property="og:title" content="Solar Calculator for Madhya Pradesh">
+  <meta property="og:description" content="Calculate solar kW, estimated cost, subsidy, payback and long-term savings with Tejas Solar.">
+  <meta property="og:image" content="https://tejassolar.in/images/hero-solar.webp">
+  <meta property="og:url" content="https://tejassolar.in/calculator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="hi_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Tejas Solar",
+    "alternateName": "Tejas Renew",
+    "telephone": ["+919179155380", "+917880291335"],
+    "email": "contact@tejassolar.in",
+    "address": { "@type": "PostalAddress", "addressLocality": "Ashoknagar", "addressRegion": "Madhya Pradesh", "addressCountry": "IN" },
+    "geo": { "@type": "GeoCoordinates", "latitude": "24.5775", "longitude": "77.7308" },
+    "url": "https://tejassolar.in/calculator.html",
+    "openingHours": "Mo-Sa 09:00-19:00",
+    "priceRange": "₹₹",
+    "description": "Interactive solar calculator for homes, commercial and industrial customers in Madhya Pradesh.",
+    "sameAs": []
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>body{background:#F8FAFC;}</style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="container-custom nav-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">☀️</span><span>Tejas Solar</span></a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="subsidy.html">Subsidy</a>
+        <a class="nav-link" href="calculator.html">Calculator</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+      <button class="btn btn-primary desktop-nav-cta" type="button" onclick="openWhatsApp('calculator')">Calculator help</button>
+      <button class="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container-custom" data-aos="fade-up">
+      <span class="eyebrow">Solar Calculator</span>
+      <h1>आपके bill से सही solar size और savings estimate करें</h1>
+      <p>यह estimate Tejas Solar config values पर based है. Final quote roof survey, structure, DISCOM rules और component selection के बाद दिया जाता है।</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container-custom calculator-shell">
+        <form class="card wizard-panel" data-solar-calculator data-aos="fade-up">
+          <div class="step-tabs" aria-label="Calculator steps">
+            <div class="step-tab" data-step-tab="1">1 Property</div>
+            <div class="step-tab" data-step-tab="2">2 Roof</div>
+            <div class="step-tab" data-step-tab="3">3 Results</div>
+          </div>
+
+          <div class="wizard-step" data-step="1">
+            <span class="eyebrow">Step 1</span>
+            <h2 class="text-3xl font-display font-bold">Your Property</h2>
+            <label class="block font-bold mt-6 mb-2" for="monthlyBillRange">Monthly electricity bill</label>
+            <div class="range-wrap">
+              <input id="monthlyBillRange" type="range" min="500" max="50000" step="100" value="3500" aria-label="Monthly electricity bill slider">
+              <input id="monthlyBillNumber" class="form-control" type="number" min="500" step="100" value="3500" aria-label="Monthly electricity bill amount">
+            </div>
+
+            <label class="block font-bold mt-6 mb-2">Property type</label>
+            <div class="choice-grid">
+              <button class="choice-card active" type="button" data-choice="propertyType" data-value="residential">Residential</button>
+              <button class="choice-card" type="button" data-choice="propertyType" data-value="commercial">Commercial</button>
+              <button class="choice-card" type="button" data-choice="propertyType" data-value="industrial">Industrial</button>
+            </div>
+
+            <label class="block font-bold mt-6 mb-2" for="city">City</label>
+            <select class="form-control" id="city">
+              <option>Ashoknagar</option>
+              <option>Guna</option>
+              <option>Other MP city</option>
+            </select>
+            <button class="btn btn-primary mt-7" type="button" data-next-step="2">Next: Roof Details</button>
+          </div>
+
+          <div class="wizard-step" data-step="2">
+            <span class="eyebrow">Step 2</span>
+            <h2 class="text-3xl font-display font-bold">Your Roof</h2>
+            <label class="block font-bold mt-6 mb-2">Roof type</label>
+            <div class="choice-grid">
+              <button class="choice-card active" type="button" data-choice="roofType" data-value="RCC Flat">🏠 RCC Flat</button>
+              <button class="choice-card" type="button" data-choice="roofType" data-value="Sloped">⛰️ Sloped</button>
+              <button class="choice-card" type="button" data-choice="roofType" data-value="Metal Sheet">🏭 Metal Sheet</button>
+            </div>
+
+            <label class="block font-bold mt-6 mb-2">Available roof area</label>
+            <div class="choice-grid">
+              <button class="choice-card" type="button" data-choice="roofArea" data-value="Small">Small<br>&lt;300 sq ft</button>
+              <button class="choice-card active" type="button" data-choice="roofArea" data-value="Medium">Medium<br>300-600</button>
+              <button class="choice-card" type="button" data-choice="roofArea" data-value="Large">Large<br>600+</button>
+            </div>
+
+            <label class="block font-bold mt-6 mb-2">Backup required?</label>
+            <div class="choice-grid">
+              <button class="choice-card" type="button" data-choice="backup" data-value="Yes">Yes<br>with battery</button>
+              <button class="choice-card active" type="button" data-choice="backup" data-value="No">No<br>grid-tied</button>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 mt-7">
+              <button class="btn btn-outline" type="button" data-prev-step="1">Back</button>
+              <button class="btn btn-primary" type="button" data-next-step="3">Show Results</button>
+            </div>
+          </div>
+
+          <div class="wizard-step" data-step="3">
+            <span class="eyebrow">Step 3</span>
+            <h2 class="text-3xl font-display font-bold">Results ready</h2>
+            <p class="text-slate-600 mt-3">Estimate generated. Use the buttons to share on WhatsApp or request a detailed quote.</p>
+            <div class="flex flex-col sm:flex-row gap-3 mt-7">
+              <button class="btn btn-outline" type="button" data-prev-step="2">Back</button>
+              <button class="btn btn-green" type="button" data-share-results><i class="fa-brands fa-whatsapp"></i> WhatsApp पर शेयर करें</button>
+            </div>
+          </div>
+        </form>
+
+        <aside class="card results-panel" data-aos="fade-up" data-aos-delay="80">
+          <span class="eyebrow">Your Estimate</span>
+          <h2 class="text-3xl font-display font-bold">Solar savings snapshot</h2>
+          <div class="result-grid mt-6">
+            <div class="result-metric"><span>Recommended system</span><strong data-result="kw">--</strong></div>
+            <div class="result-metric"><span>Estimated project cost</span><strong data-result="cost">--</strong></div>
+            <div class="result-metric"><span>Applicable subsidy</span><strong data-result="subsidy">--</strong></div>
+            <div class="result-metric"><span>Net cost after subsidy</span><strong data-result="netCost">--</strong></div>
+            <div class="result-metric"><span>Monthly savings</span><strong data-result="monthlySavings">--</strong></div>
+            <div class="result-metric"><span>Annual savings</span><strong data-result="annualSavings">--</strong></div>
+            <div class="result-metric"><span>Payback period</span><strong data-result="payback">--</strong></div>
+            <div class="result-metric"><span>25-year savings</span><strong data-result="totalSavings">--</strong></div>
+          </div>
+          <div class="bar-chart">
+            <div class="bar-line"><span>Current bill</span><div class="bar-track"><span data-bar="bill" style="width:50%"></span></div></div>
+            <div class="bar-line"><span>Solar savings</span><div class="bar-track"><span data-bar="savings" style="width:50%"></span></div></div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <button class="btn btn-green" type="button" onclick="openWhatsApp('calculator')">फ्री साइट सर्वे बुक करें</button>
+            <a class="btn btn-outline" href="#quote-form">Detailed Quote पाएं</a>
+          </div>
+          <p class="text-slate-500 text-sm mt-5">Assumptions: avg sun hours, tariff, efficiency and pricing are read from <code>js/config.js</code>. Final numbers may vary after survey.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="quote-form" class="section bg-white">
+      <div class="container-custom grid lg:grid-cols-2 gap-10 items-start">
+        <div data-aos="fade-right">
+          <span class="eyebrow">Detailed Quote</span>
+          <h2 class="text-4xl md:text-5xl font-display font-bold">Estimate को site survey में convert करें</h2>
+          <p class="lead mt-4">Form भरें या WhatsApp करें। हमारी team roof area, bill और subsidy eligibility confirm करके practical quotation देगी।</p>
+          <button class="btn btn-green mt-6" type="button" onclick="openWhatsApp('quote')"><i class="fa-brands fa-whatsapp"></i> WhatsApp quote</button>
+        </div>
+        <form class="card p-7" data-lead-form="calculator">
+          <div class="grid md:grid-cols-2 gap-4">
+            <div><label class="font-bold" for="name">Name*</label><input class="form-control mt-2" id="name" name="name" required></div>
+            <div><label class="font-bold" for="phone">Phone*</label><input class="form-control mt-2" id="phone" name="phone" type="tel" pattern="[0-9+ ]{10,15}" required></div>
+            <div><label class="font-bold" for="calcCity">City*</label><select class="form-control mt-2" id="calcCity" name="city" required><option>Ashoknagar</option><option>Guna</option><option>Other MP city</option></select></div>
+            <div><label class="font-bold" for="property">Property type*</label><select class="form-control mt-2" id="property" name="property_type" required><option>Residential</option><option>Commercial</option><option>Industrial</option></select></div>
+          </div>
+          <label class="font-bold block mt-4" for="message">Message</label>
+          <textarea class="form-control mt-2" id="message" name="message" rows="4" placeholder="Monthly bill, roof size, location..."></textarea>
+          <button class="btn btn-primary mt-5" type="submit">फ्री कोटेशन पाएं</button>
+          <div class="form-message"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-custom footer-grid">
+      <div><a class="logo" href="index.html"><span class="logo-mark">☀️</span><span>Tejas Solar</span></a><p class="mt-4">भरोसेमंद सोलर सॉल्यूशन | Trusted Solar Solutions</p><p class="mt-4 text-amber-200">स्वच्छ ऊर्जा अपनाइए, भविष्य सुरक्षित बनाइए</p></div>
+      <div><h3 class="footer-title">Pages</h3><div class="footer-links"><a href="about.html">About</a><a href="services.html">Services</a><a href="subsidy.html">Subsidy</a><a href="calculator.html">Calculator</a><a href="contact.html">Contact</a></div></div>
+      <div><h3 class="footer-title">Local SEO</h3><div class="footer-links"><a href="ashoknagar-solar.html">Solar in Ashoknagar</a><a href="guna-solar.html">Solar in Guna</a></div></div>
+      <div><h3 class="footer-title">Contact</h3><div class="footer-links"><a data-phone-link="phone1" href="tel:+919179155380">+91 91791 55380</a><a data-phone-link="phone2" href="tel:+917880291335">+91 78802 91335</a><a data-email-link href="mailto:contact@tejassolar.in">contact@tejassolar.in</a><button class="btn btn-green mt-2" type="button" onclick="openWhatsApp('general')">WhatsApp</button></div><p class="mt-4">Ashoknagar & Guna, Madhya Pradesh</p></div>
+    </div>
+    <div class="container-custom mt-10 pt-6 border-t border-slate-700 text-sm text-slate-400">© 2026 Tejas Solar / Tejas Renew. All rights reserved.</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
